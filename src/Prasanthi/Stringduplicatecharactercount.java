@@ -10,6 +10,7 @@ public class Stringduplicatecharactercount {
 		// TODO Auto-generated method stub
 		String s="I am Learning Java programming";
 		String str=s.replaceAll("\\s+", "");
+		System.out.print(str);
 		 char[] ch=str.toLowerCase().toCharArray();
 		System.out.print(str.toCharArray());
 		Map<Character,Integer> map=new LinkedHashMap<>();
