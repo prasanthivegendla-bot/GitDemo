@@ -22,6 +22,8 @@ public class Stringduplicatecharactercount {
         for (Map.Entry<Character, Integer> entry : map.entrySet()) {
             System.out.println(entry.getKey() + " : " + entry.getValue());
         }
+        System.out.println("Test");
+        System.out.println("Develop");
 	}
 
 }
